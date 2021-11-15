@@ -1,12 +1,15 @@
-Welcome to the mysql-notes wiki!
+# Welcome to the mysql-notes wiki!
 
-> Select Database
+### Select Database
 `use <database>;`
 
-> List Tables
+### List Tables
 `show tables;`
 
-> Display columns
-`show columns from <table>;` ## if database is selected
+### Display columns
 `show columns from <database>.<table>;`
+
+> if database is selected<br>
+`show columns from <table>;`
+
 
