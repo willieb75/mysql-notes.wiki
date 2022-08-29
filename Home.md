@@ -1,15 +1,27 @@
 # Welcome to the mysql-notes wiki!
 
 ### Select Database
-`use <database>;`
+~~~~sql
+use <database>;
+~~~~
 
 ### List Tables
-`show tables;`
+~~~~sql
+show tables;
+~~~~
 
 ### Display columns
-`show columns from <database>.<table>;`
+~~~~sql
+show columns from <database>.<table>;
+~~~~
 
 > if database is selected<br>
-`show columns from <table>;`
+~~~~sql
+show columns from <table>;
+~~~~
 
 
+### Connect to database through docker
+```sh
+docker exec -it mdb mariadb --user root -pPassword123!
+```
